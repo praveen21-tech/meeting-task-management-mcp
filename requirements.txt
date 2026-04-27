@@ -1,0 +1,9 @@
+mcp[cli]
+groq
+chromadb
+hypothesis
+pytest
+python-dotenv
+sentence-transformers
+sounddevice
+numpy
